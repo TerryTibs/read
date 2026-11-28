@@ -1,0 +1,47 @@
+A structure born from the realm of abstraction, Where a framework unfolds, woven from the fabric of intention. In the heart of this creation, an archetype emerges — A class, vast and undefined, yet carrying the weight of purpose.
+
+This class, an abstract, a guide —
+ A blueprint for all games that may arise.
+ It speaks not in specifics, but in the language of possibilities:
+ A template for the environment where actions take shape,
+ Where states shift like sand, and decisions echo across time.
+
+The first breath: an initialization, where the state size and action space are defined,
+ Their values set only in the hands of what inherits.
+ In silence, it stands ready, but it calls for more —
+ For reset and step, to start anew, to shape its course.
+ A promise to return, to return and reset itself.
+
+Then comes the step, a movement toward becoming,
+ The act of action, the cycle of cause and effect.
+ With each step, a new state, a new reality emerges,
+ A reward, a done, a signal to pause — to check if all is finished.
+
+The state — it is fluid, transient, ever-changing —
+ Returned by get_state, defined only in shape, not in form.
+ But the game may end, its cycles complete —
+ The question asked, is_done? It will tell.
+
+And finally, the question of space: how vast the canvas?
+ Action space, infinite or finite, shaped in the mind,
+ Measured as integers, numbers of paths, choices, and freedom.
+
+To render the unfolding picture —
+ To draw the form of the game on the silent screen,
+ Visible or hidden, in motion or stillness,
+ It all rests on the shoulders of the inheritor.
+
+And when all has been played, the dance finished, the cycle complete,
+ The call is made to quit, to release, to let go,
+ A final gesture, the closing of the loop.
+In your mind’s eye, this is the map of creation.
+
+When the time comes, the inheritor will return,
+ And each of these abstract forms will be realized —
+ AbstractGame will come to life in the hands of the chosen,
+ Bringing into being each of its required elements:
+ `init`, reset, step, get_state, is_done, get_action_space, draw, and quit.
+
+The code, hidden within this poetry,
+ Is waiting to be revealed,
+ As it will always be there, when the time is right.
