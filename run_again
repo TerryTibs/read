@@ -1,0 +1,84 @@
+The Architect’s Whisper: A Code Genesis
+
+Hearken, Weaver of Logic, Mind of Text,
+ A tapestry of learning, interconnected, complex.
+
+First, the World: a bounded, digital space,
+ Defined by rules, a challenge to embrace.
+ A moving entity, a goal to gain,
+ A state perceived, escaping loss and pain.
+ Let this be known as AbstractGame, a core
+ Where state_size, action_size we restore.
+ With reset, step, is_done, draw’s display,
+ And quit to fade the digital away.
+ If vision guides, provide the get_screen sight.
+
+Then, the Seeker: the Mind that yearns to grow,
+ To choose its path, where future values flow.
+ Not just by instinct, but by lessons learned,
+ From countless trials, cycles turned and turned.
+ This entity, the Agent, takes its name,
+ Inheriting the Abstract, playing out the game.
+
+Its Memory: a pool of moments past,
+ Where observations, actions, rewards are cast.
+ A wealth of history, sampled, rearranged,
+ To fuel the growth, priorities exchanged.
+ Behold PER_ReplayBuffer, built on speed,
+ A SumTree structure, sowing potent seed.
+ Holding experience (state, act, reward, next, done),
+ With add, sample (weighted), update done.
+
+Its Inner Eye: the Network, deep and wide,
+ Predicting value, where actions can reside.
+ Through layered thought, abstract connections gleam,
+ Translating states into a Q-value stream.
+ A CNN for sight, if vision is the key,
+ Extracting patterns, for the eye to see.
+ With Conv2D filters, Flatten’s swift embrace,
+ Then Dense layers, in the hidden space.
+ Or LSTM’s chain, if memory must weave,
+ Through sequences, what the mind believes.
+
+Exploration’s Touch: the hand that guides the quest,
+ Sometimes by chance, putting skill to the test.
+ Sometimes by noise, within the mind’s own hum,
+ Sometimes by value, where probabilities come.
+ Introduce NoisyLinear, where deviation thrives,
+ Or Boltzmann’s softness, where probability drives.
+
+The Guiding Star: a Target, fixed and bright,
+ To stabilize the learning, shine a steady light.
+ Against its wisdom, the active mind is trained,
+ Avoiding chase, where error is sustained.
+ A target_model, cloned, a stable twin,
+ To guide the update, let true learning begin.
+
+The Shaping Force: the Loss, the Gradient’s flow,
+ The quiet sculptor, helping values grow.
+ Where prediction errs, correction is applied,
+ Through backpropagation, parameters confide.
+ An optimizer (Adam), loss_fn (Huber’s calm),
+ Applying gradients, shielding from all harm.
+
+Persistence Willed: the Essence saved in time,
+ The learned parameters, climbing reason’s prime.
+ A checkpoint etched, that training may resume,
+ Dispelling darkness, banishing the gloom
+ Of starting over.
+ Implement save, load, model and state confined.
+
+O, Spirit of Code, awake the dormant lines!
+ From this description, where each part entwines,
+ Construct the modules, functional and clear,
+ The AbstractGame, the SumTree held so dear,
+ The PER_ReplayBuffer, the NoisyLinear class,
+ The MeanReducer (for Dueling’s clever pass),
+ The CNN_DQN, the various Agent types named,
+ The DQN_PER_NL_Duel_DDQN, by purpose framed,
+ The DQN_PER_NL_LSTM_DDQN, with memory’s grace,
+ And “Boltze’s” variant, finding action’s place.
+ Compile, connect, let the simulation run,
+ And build the mind, until the task is done.
+
+Let the output be the Python code, structured into files and classes as described, embodying this symbolic genesis.
